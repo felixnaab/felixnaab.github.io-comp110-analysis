@@ -18,16 +18,14 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 
-title: Your awesome title
-email: your-email@example.com
-description: >- # this means to ignore newlines until "baseurl:"
-  Write an awesome description for your new site here. You can edit this
-  line in _config.yml. It will appear in your document head meta (for
-  Google search results) and in your feed.xml site description.
-baseurl: "felixnaab.github.io/comp110-analysis"
-url: "https://felixnaab.github.io/comp110-analysis" # the base hostname & protocol for your site, e.g. http://example.com
-twitter_username: jekyllrb
-github_username:  jekyll
+title: Felix Naab's COMP110 Analysis
+email: naab@ad.unc.edu
+description: >- A data analysis project for COMP110 at UNC Chapel Hill, Spring 2026.
+
+baseurl: "/felixnaab.github.io-comp110-analysis"
+url: "https://felixnaab.github.io/felixnaab.github.io-comp110-analysis"
+twitter_username: n/a
+github_username:  felixnaab
 
 # Build settings
 # Build settings
