@@ -20,10 +20,10 @@
 
 title: Felix Naab's COMP110 Analysis
 email: naab@ad.unc.edu
-description: >- A data analysis project for COMP110 at UNC Chapel Hill, Spring 2026.
+description: "A data analysis project for COMP110 at UNC Chapel Hill, Spring 2026."
 
 baseurl: "/felixnaab.github.io-comp110-analysis"
-url: "https://felixnaab.github.io/felixnaab.github.io-comp110-analysis"
+url: "https://felixnaab.github.io"
 twitter_username: n/a
 github_username:  felixnaab
 
